@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "build": 9,
-  "url": "https://github.com/llzatar/masroofi-app/releases/download/v1.5.0/Masroofi_v1.5.0.apk",
-  "notes": "بحث وفلترة للعمليات، واللغة الإنجليزية (من «حسابي ← اللغة»)."
+  "version": "1.5.1",
+  "build": 10,
+  "url": "https://github.com/llzatar/masroofi-app/releases/download/v1.5.1/Masroofi_v1.5.1.apk",
+  "notes": "شروحات بالفيديو في «عن التطبيق»: إضافة عملية، التصنيفات، التقارير والبحث، التصدير والسحابة."
 }
