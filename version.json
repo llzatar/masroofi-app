@@ -1,6 +1,6 @@
 {
-  "version": "1.5.1",
-  "build": 10,
-  "url": "https://github.com/llzatar/masroofi-app/releases/download/v1.5.1/Masroofi_v1.5.1.apk",
-  "notes": "شروحات بالفيديو في «عن التطبيق»: إضافة عملية، التصنيفات، التقارير والبحث، التصدير والسحابة."
+  "version": "1.5.2",
+  "build": 11,
+  "url": "https://github.com/llzatar/masroofi-app/releases/download/v1.5.2/Masroofi_v1.5.2.apk",
+  "notes": "تذكير يومي بتسجيل المصاريف (من «حسابي»)، وقائمة «الجديد» بعد كل تحديث."
 }
