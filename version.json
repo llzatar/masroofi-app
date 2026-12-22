@@ -1,6 +1,6 @@
 {
-  "version": "1.5.2",
-  "build": 11,
-  "url": "https://github.com/llzatar/masroofi-app/releases/download/v1.5.2/Masroofi_v1.5.2.apk",
-  "notes": "تذكير يومي بتسجيل المصاريف (من «حسابي»)، وقائمة «الجديد» بعد كل تحديث."
+  "version": "1.6.0",
+  "build": 12,
+  "url": "https://github.com/llzatar/masroofi-app/releases/download/v1.6.0/Masroofi_v1.6.0.apk",
+  "notes": "البنك والكاش: تشوف مجموع فلوسك وكل واحد لحاله، وتختار من وين دفعت، وتحوّل بينهم."
 }
