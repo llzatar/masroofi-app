@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/masroofi-app/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="مصروفي تطبيق عربي مجاني لتسجيل المصاريف والدخل وإدارة الميزانية الشهرية، مع تقارير وتحليلات وتصدير PDF وExcel. يعمل في المتصفح وعلى أندرويد.">
+  <link rel="canonical" href="https://llzatar.github.io/masroofi-app/">
+  <!-- Link previews (WhatsApp, X, Telegram…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="مصروفي">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:title" content="مصروفي — تطبيق لتسجيل المصاريف وإدارة الميزانية">
+  <meta property="og:description" content="مصروفي تطبيق عربي مجاني لتسجيل المصاريف والدخل وإدارة الميزانية الشهرية، مع تقارير وتحليلات وتصدير PDF وExcel. يعمل في المتصفح وعلى أندرويد.">
+  <meta property="og:url" content="https://llzatar.github.io/masroofi-app/">
+  <meta property="og:image" content="https://llzatar.github.io/masroofi-app/icons/Icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"مصروفي","alternateName":"Masroofi","url":"https://llzatar.github.io/masroofi-app/","inLanguage":"ar","applicationCategory":"FinanceApplication","operatingSystem":"Web, Android","description":"مصروفي تطبيق عربي مجاني لتسجيل المصاريف والدخل وإدارة الميزانية الشهرية، مع تقارير وتحليلات وتصدير PDF وExcel. يعمل في المتصفح وعلى أندرويد.","offers":{"@type":"Offer","price":"0","priceCurrency":"SAR"}}
+  </script>
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="مصروفي">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>مصروفي — تطبيق لتسجيل المصاريف وإدارة الميزانية</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#17151F">
+  <meta name="referrer" content="no-referrer">
+  <style>
+    html, body { margin: 0; height: 100%; background: #0F0F12; }
+    #boot { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+    #boot img { width: 96px; height: 96px; border-radius: 24px; animation: pulse 1.4s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .55; transform: scale(.96); } }
+    /* Words for search engines and screen readers; the app draws over the page once it loads. */
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <div id="boot"><img src="icons/Icon-192.png" alt="مصروفي"></div>
+  <div class="sr">
+    <h1>مصروفي — تطبيق عربي لتسجيل المصاريف وإدارة الميزانية</h1>
+    <p>سجّل مصروفاتك ودخلك في ثوانٍ، وتابع ميزانية الشهر، وشوف تقارير وتحليلات واضحة، وصدّرها PDF وExcel. مجاني وبدون إعلانات.</p>
+    <a href="about/">تعرّف على مصروفي</a>
+  </div>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+  <script>
+    // Hide the loading logo once the app has drawn its first frame.
+    window.addEventListener('flutter-first-frame', () => document.getElementById('boot')?.remove());
+  </script>
+</body>
+</html>

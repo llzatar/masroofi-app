@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مصروفي — تطبيق مجاني لتسجيل المصاريف وإدارة الميزانية</title>
+  <meta name="description" content="مصروفي تطبيق عربي مجاني لتسجيل المصاريف والدخل وإدارة الميزانية الشهرية، مع تقارير وتحليلات ذكية وتصدير PDF وExcel. استخدمه من المتصفح أو حمّله على أندرويد.">
+  <link rel="canonical" href="https://llzatar.github.io/masroofi-app/about/">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <meta name="theme-color" content="#17151F">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="مصروفي">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:title" content="مصروفي — تطبيق مجاني لتسجيل المصاريف وإدارة الميزانية">
+  <meta property="og:description" content="سجّل مصاريفك ودخلك في ثوانٍ، وتابع ميزانيتك، وشوف تقارير واضحة. من المتصفح أو على أندرويد.">
+  <meta property="og:url" content="https://llzatar.github.io/masroofi-app/about/">
+  <meta property="og:image" content="https://llzatar.github.io/masroofi-app/icons/Icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"SoftwareApplication","name":"مصروفي","alternateName":"Masroofi","url":"https://llzatar.github.io/masroofi-app/","inLanguage":"ar","applicationCategory":"FinanceApplication","operatingSystem":"Web, Android 7+","description":"تطبيق عربي مجاني لتسجيل المصاريف والدخل وإدارة الميزانية الشهرية، مع تقارير وتحليلات وتصدير PDF وExcel.","offers":{"@type":"Offer","price":"0","priceCurrency":"SAR"}},
+    {"@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"هل مصروفي مجاني؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مصروفي مجاني بالكامل وبدون إعلانات."}},
+      {"@type":"Question","name":"هل أحتاج حساب لاستخدام مصروفي؟","acceptedAnswer":{"@type":"Answer","text":"في الموقع نعم، عشان تنحفظ بياناتك في حسابك. في تطبيق الأندرويد الحساب اختياري، وتقدر تستخدمه بدون حساب وبدون إنترنت."}},
+      {"@type":"Question","name":"هل بياناتي آمنة؟","acceptedAnswer":{"@type":"Answer","text":"بياناتك مرتبطة بحسابك ولا يقدر أحد غيرك يشوفها، ولا نرسلها لأي جهة إعلانات أو تتبّع."}},
+      {"@type":"Question","name":"هل أقدر أستخدم نفس الحساب في الجوال والكمبيوتر؟","acceptedAnswer":{"@type":"Answer","text":"نعم، سجّل دخولك بنفس الحساب في التطبيق والموقع، وتتزامن بياناتك بينهم."}}
+    ]}
+  ]}
+  </script>
+  <style>
+    :root { --bg:#0F0F12; --card:#18171E; --line:#2A2833; --text:#F2F1F6; --muted:#A9A6B6; --primary:#6D5BD6; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; line-height:1.8; }
+    a { color: inherit; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 32px 20px 56px; }
+    header { display:flex; align-items:center; gap:12px; }
+    header img { width:44px; height:44px; border-radius:12px; }
+    header b { font-size:20px; }
+    .hero { display:grid; grid-template-columns: 1.2fr 1fr; gap:40px; align-items:center; padding: 48px 0 24px; }
+    h1 { font-size: clamp(28px, 4.4vw, 44px); line-height:1.35; margin:0 0 14px; }
+    .lead { color:var(--muted); font-size:18px; margin:0 0 28px; }
+    .btns { display:flex; flex-wrap:wrap; gap:12px; }
+    .btn { display:inline-block; text-decoration:none; padding:14px 22px; border-radius:14px; font-weight:600; font-size:16px; }
+    .btn.main { background:var(--primary); color:#fff; }
+    .btn.ghost { border:1px solid var(--line); background:var(--card); }
+    .logo-big { justify-self:center; width:min(260px, 70%); aspect-ratio:1; border-radius:28%; background:linear-gradient(135deg, var(--primary), #2b2450); display:grid; place-items:center; box-shadow:0 30px 80px rgba(109,91,214,.25); }
+    .logo-big img { width:62%; border-radius:22%; }
+    h2 { font-size:24px; margin:48px 0 18px; }
+    .grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; }
+    .card h3 { margin:0 0 6px; font-size:17px; }
+    .card p { margin:0; color:var(--muted); font-size:15px; }
+    details { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 18px; margin-bottom:10px; }
+    summary { cursor:pointer; font-weight:600; }
+    details p { color:var(--muted); margin:8px 0 0; }
+    footer { margin-top:48px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); padding-top:20px; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding-top: 28px; }
+      .logo-big { display:none; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="../icons/Icon-192.png" alt="شعار مصروفي">
+      <b>مصروفي</b>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>مصروفي: سجّل مصاريفك واعرف وين تروح فلوسك</h1>
+          <p class="lead">تطبيق عربي مجاني لتسجيل المصروفات والدخل وإدارة الميزانية الشهرية، مع تقارير واضحة وتحليلات ذكية. استخدمه من المتصفح على الكمبيوتر أو الجوال، أو حمّله على أندرويد.</p>
+          <div class="btns">
+            <a class="btn main" href="../">افتح مصروفي في المتصفح</a>
+            <a class="btn ghost" href="https://github.com/llzatar/masroofi-app/releases/latest">حمّل تطبيق الأندرويد</a>
+          </div>
+        </div>
+        <div class="logo-big"><img src="../icons/Icon-512.png" alt=""></div>
+      </section>
+
+      <h2>وش يقدر يسوي مصروفي؟</h2>
+      <div class="grid">
+        <div class="card"><h3>تسجيل في ثوانٍ</h3><p>أضف المصروف أو الدخل بمبلغه وفئته وملاحظة، من لوحة أرقام سريعة أو من كيبورد الكمبيوتر.</p></div>
+        <div class="card"><h3>ميزانية الشهر</h3><p>حدد ميزانيتك الشهرية وتابع كم صرفت منها وكم باقي لك.</p></div>
+        <div class="card"><h3>تقارير وتحليلات</h3><p>شوف مصاريفك موزعة حسب الفئة، وقارن الأسبوع والشهر والسنة بما قبلها.</p></div>
+        <div class="card"><h3>تصدير PDF وExcel</h3><p>صدّر تقريرك الشهري واحتفظ فيه أو شاركه.</p></div>
+        <div class="card"><h3>فئات على كيفك</h3><p>أضف فئاتك، وغيّر أسماءها وأيقوناتها، ورتبها مثل ما تبي.</p></div>
+        <div class="card"><h3>حساب واحد لكل أجهزتك</h3><p>سجّل دخولك في الجوال والكمبيوتر، وتتزامن بياناتك بينهم.</p></div>
+      </div>
+
+      <h2>أسئلة شائعة</h2>
+      <details><summary>هل مصروفي مجاني؟</summary><p>نعم، مجاني بالكامل وبدون إعلانات.</p></details>
+      <details><summary>هل أحتاج حساب؟</summary><p>في الموقع نعم، عشان تنحفظ بياناتك في حسابك. في تطبيق الأندرويد الحساب اختياري، وتقدر تستخدمه بدون حساب وبدون إنترنت.</p></details>
+      <details><summary>هل بياناتي آمنة؟</summary><p>بياناتك مرتبطة بحسابك ولا يقدر أحد غيرك يشوفها، ولا نرسلها لأي جهة إعلانات أو تتبّع. اقرأ <a href="https://github.com/llzatar/masroofi-app/blob/main/PRIVACY.md">سياسة الخصوصية</a>.</p></details>
+      <details><summary>هل أقدر أستخدم نفس الحساب في الجوال والكمبيوتر؟</summary><p>نعم، سجّل دخولك بنفس الحساب في التطبيق والموقع، وتتزامن بياناتك.</p></details>
+      <details><summary>كيف أثبّت تطبيق الأندرويد؟</summary><p>افتح صفحة <a href="https://github.com/llzatar/masroofi-app/releases/latest">آخر إصدار</a> من جوالك وحمّل ملف APK ثم افتحه. يحتاج أندرويد 7 أو أحدث.</p></details>
+    </main>
+
+    <footer>
+      مصروفي · <a href="../">افتح الموقع</a> · <a href="https://github.com/llzatar/masroofi-app">صفحة التطبيق على GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>
